@@ -9,6 +9,7 @@ project:
   toc:
     - file: index.md
     - file: stages/index.md
+    - file: solutions/index.md
 site:
   template: book-theme
   options:
